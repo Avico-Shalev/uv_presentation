@@ -2,6 +2,12 @@
 layout: two-cols-header-top
 ---
 
+<style>
+.two-cols-header-top {
+  column-gap: 3rem !important;
+}
+</style>
+
 # Solution: Use uv *Inside* a Conda Environment
 
 Your migration bridge.
