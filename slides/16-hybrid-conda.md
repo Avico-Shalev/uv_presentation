@@ -26,6 +26,9 @@ Conda handles native libraries.
 conda create -n hybrid python=3.12 gdal proj geos
 conda activate hybrid
 pip install uv
+uv venv --system-site-packages
 uv add fastapi
 uv sync
 ```
+
+**Key:** `--system-site-packages` lets your `.venv` access conda's native binaries while keeping Python packages isolated.
